@@ -1,0 +1,12 @@
+{
+  "name": "iran-nameh-news-fetcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "اسکریپت مستقل برای گیت‌هاب اکشن: هر بازه زمانی از فیدهای RSS می‌خواند و نتیجه را در frontend/assets/data/live-news.json ذخیره می‌کند.",
+  "main": "fetch-news.js",
+  "scripts": { "start": "node fetch-news.js" },
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "sanitize-html": "^2.13.0"
+  }
+}
